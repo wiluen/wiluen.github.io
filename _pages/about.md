@@ -35,6 +35,12 @@ redirect_from:
 
 
 # 📝 Publications 
+
+- &nbsp; <span class="badge" style="font-size:16px;">ICSE '27 (CCF A)</span> &nbsp;**HULU: State-Adaptive Skill Orchestration for Agentic Cloud Root Cause Analysis**
+
+  <span style="font-size:14px;"> <strong style="color:#DE3163">Yilun Wang</strong>, Guangba Yu, Michael R. Lyu. </span>
+
+  <span style="font-size:14px;"> *The 49th IEEE/ACM International Conference on Software Engineering, Bublin, Ireland, April 2027.* </span>
   
 - &nbsp; <span class="badge" style="font-size:16px;">ICSE '26 (CCF A)</span> &nbsp;**InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching**
 
