@@ -23,7 +23,7 @@ redirect_from:
 
 
 # 🔥 News
-- *2025.09*: &nbsp;🎉🎉 Our HULU was accepted by <span style="color:Red ;">ICSE'27</span>.
+- *2026.12*: &nbsp;🎉🎉 Our HULU was accepted by <span style="color:Red ;">ICSE'27</span>.
 - *2025.09*: &nbsp;🎉🎉 Our DRR was accepted by <span style="color:Red ;">SoCC'25</span>.
 - *2025.06*: &nbsp;🎉🎉 Our InferLog was accepted without revision by <span style="color:Red ;">ICSE'26</span> with an acceptance rate of 9% (60/660).
 - *2025.05*: &nbsp;🎉🎉 Our LLMConf was accepted by <span style="color:Red ;">IWQOS'25</span>.
