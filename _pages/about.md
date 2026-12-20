@@ -36,6 +36,12 @@ redirect_from:
 
 # 📝 Publications 
 
+- &nbsp; <span class="badge" style="font-size:16px;">Arxiv</span> &nbsp;**Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems**
+
+  <span style="font-size:14px;"> <strong style="color:#DE3163">Yilun Wang</strong>, Guangba Yu, Haiyu Huang, Yujie Huang, Zirui Wang, Pengfei Chen, Michael R. Lyu. </span>
+
+  <span style="font-size:14px;"> *ACM Transactions on Software Engineering and Methodology(under review).* </span>[[Paper](https://arxiv.org/abs/2603.00468)][[Code]([https://github.com/IntelligentDDS/LLMRCA](https://github.com/LLM4Ops/Cloud-OpsBench))]
+  
 - &nbsp; <span class="badge" style="font-size:16px;">ICSE '27 (CCF A)</span> &nbsp;**HULU: State-Adaptive Skill Orchestration for Agentic Cloud Root Cause Analysis**
 
   <span style="font-size:14px;"> <strong style="color:#DE3163">Yilun Wang</strong>, Guangba Yu, Michael R. Lyu. </span>
